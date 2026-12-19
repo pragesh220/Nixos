@@ -2,7 +2,7 @@
 
 let
   libs = with pkgs; [
-    # GTK / JavaFX UI
+    # UI (GTK / JavaFX)
     gtk3
     glib
     cairo
@@ -32,9 +32,10 @@ let
     libxxf86vm
   ];
 
-  launcherScript = pkgs.writeShellScriptBin "minecraft-launcher" ''
+  launcher = pkgs.writeShellScriptBin "minecraft-launcher" ''
     export LD_LIBRARY_PATH="/run/opengl-driver/lib:${pkgs.lib.makeLibraryPath libs}"
 
+    # Run on the NVIDIA GPU
     export __NV_PRIME_RENDER_OFFLOAD=1
     export __GLX_VENDOR_LIBRARY_NAME=nvidia
 
@@ -44,5 +45,5 @@ let
   '';
 in
 {
-  environment.systemPackages = [ launcherScript ];
+  environment.systemPackages = [ launcher ];
 }

@@ -2,21 +2,25 @@
 
 {
   environment.systemPackages = with pkgs; [
+    # Toolchains
+    gcc
+    gnumake
+    cmake
+    gdb
+    python3
+    jdk25
     php
     phpPackages.composer
-    sqlite
-    gcc 
-    gnumake 
-    cmake 
-    gdb
-    python3 
+
+    # Rust
     rustc
     cargo
     rust-analyzer
     rustfmt
     clippy
-    zed-editor
-    jdk25
 
+    # Misc
+    sqlite
+    zed-editor
   ];
 }

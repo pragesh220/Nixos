@@ -1,25 +1,20 @@
-{ config, pkgs, ... }:
+{ config, ... }:
 
 {
-  # Enable graphics driver support
   hardware.graphics = {
     enable = true;
-    enable32Bit = true; # Required for 32-bit Wine/Steam games
-    extraPackages32 = [
-      config.hardware.nvidia.package.lib32
-    ];
+    enable32Bit = true; # 32-bit Wine / Steam games
+    extraPackages32 = [ config.hardware.nvidia.package.lib32 ];
   };
 
-  # Tell X11 / Wayland which drivers to use
-  # "modesetting" handles the Intel iGPU, "nvidia" handles the dGPU —
-  # both are required for offload mode to actually let the dGPU sleep
+  # "modesetting" drives the Intel iGPU, "nvidia" the dGPU. Both are needed
+  # for offload mode to let the dGPU sleep.
   services.xserver.videoDrivers = [ "modesetting" "nvidia" ];
 
-  # Configure NVIDIA driver options
   hardware.nvidia = {
     package = config.boot.kernelPackages.nvidiaPackages.legacy_580;
+    open = false; # legacy_580 supports pre-Turing cards only via the closed module
     modesetting.enable = true;
-    open = false;
     powerManagement.enable = true;
     nvidiaSettings = true;
 
@@ -29,7 +24,6 @@
         enableOffloadCmd = true;
         offloadCmdMainProgram = "prime-run";
       };
-
       intelBusId = "PCI:0@0:2:0";
       nvidiaBusId = "PCI:2@0:0:0";
     };

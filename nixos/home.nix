@@ -1,11 +1,9 @@
-{ config, pkgs, inputs, ... }:
+{ pkgs, ... }:
 
 {
   home.username = "pragesh220";
   home.homeDirectory = "/home/pragesh220";
-
-  # Keep this at the version you initially chose.
-  home.stateVersion = "26.11";
+  home.stateVersion = "26.11"; # keep at the version you first chose
 
   home.packages = with pkgs; [
     nerd-fonts.jetbrains-mono
@@ -33,21 +31,14 @@
       name = "Papirus-Dark";
       package = pkgs.papirus-icon-theme;
     };
-
     gtk3.extraConfig."gtk-application-prefer-dark-theme" = 1;
     gtk4.extraConfig."gtk-application-prefer-dark-theme" = 1;
   };
 
-  programs.starship = {
-    enable = true;
-    enableFishIntegration = true;
-  };
-
+  # Starship itself is initialised in modules/fish.nix; this only supplies the config.
   xdg.configFile."starship.toml".source = ./starship.toml;
 
-  home.sessionVariables = {
-    EDITOR = "nvim";
-  };
+  home.sessionVariables.EDITOR = "nvim";
 
   programs.home-manager.enable = true;
 }
