@@ -26,8 +26,6 @@
 
     # Desktop shell
     noctalia
-    quickshell
-    mako
     wl-clipboard
     hyprpicker
     socat
