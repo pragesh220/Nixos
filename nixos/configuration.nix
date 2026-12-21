@@ -6,7 +6,6 @@
 
 {
   imports = [
-    inputs.mangowm.nixosModules.mango
     ./hardware-configuration.nix # Include the results of the hardware scan.
 
     ./modules/desktop.nix
