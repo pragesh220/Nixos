@@ -2,13 +2,9 @@
 
 {
   # ── Compositor ──────────────────────────────────────────────────────
-  # Enable Niri
-  programs.niri.enable = true;
+  # MangoWC provides the Wayland session and display-manager login entry.
+  programs.mango.enable = true;
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
-
-  # xdg.portal.config.niri = {
-  #   "org.freedesktop.impl.portal.FileChooser" = [ "gtk" ]; # or "kde"
-  # };
 
   # ── Polkit ──────────────────────────────────────────────────────────
   security.polkit.enable = true;

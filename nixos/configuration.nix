@@ -2,10 +2,11 @@
 # your system. Help is available in the configuration.nix(5) man page, on
 # https://search.nixos.org/options and in the NixOS manual (`nixos-help`).
 
-{ pkgs, ... }:
+{ inputs, pkgs, ... }:
 
 {
   imports = [
+    inputs.mangowm.nixosModules.mango
     ./hardware-configuration.nix # Include the results of the hardware scan.
 
     ./modules/desktop.nix

@@ -12,6 +12,7 @@
     pciutils
     btop
     fastfetch
+    xhost
 
     # Shell & terminal
     kitty
@@ -20,12 +21,13 @@
     bat
     cmatrix
     cava
+    fzf
+    ripgrep
 
     # Desktop shell
     noctalia
     quickshell
     mako
-    xwayland-satellite
     wl-clipboard
     hyprpicker
     socat
@@ -50,6 +52,7 @@
     gimp
     qbittorrent
     motrix
+    vesktop
 
     # Theming
     nwg-look

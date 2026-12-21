@@ -7,6 +7,12 @@
     interactiveShellInit = ''
       set -g fish_greeting ""
       starship init fish | source
+
+      function run-gui-root
+        xhost +SI:localuser:root >/dev/null
+        sudo -E $argv
+        xhost -SI:localuser:root >/dev/null
+      end
     '';
 
     shellAliases = {
@@ -48,3 +54,4 @@
 
   users.users.pragesh220.shell = pkgs.fish;
 }
+
