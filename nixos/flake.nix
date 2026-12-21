@@ -4,12 +4,6 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
-    # Mango Wayland compositor and its NixOS module.
-    mangowm = {
-      url = "github:mangowm/mango";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     home-manager = {
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -24,7 +18,6 @@
       modules = [
         ./configuration.nix
         home-manager.nixosModules.home-manager
-
         {
           home-manager = {
             useGlobalPkgs = true;
