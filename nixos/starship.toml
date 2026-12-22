@@ -6,7 +6,14 @@ add_newline = true
 palette = "gruvbox_dark"
 
 format = """
-$cmd_duration$os$directory$git_branch$git_status$c$cpp$rust$golang$zig$lua$nodejs$bun$deno$php$ruby$perl$java$kotlin$scala$dart$swift$dotnet$elixir$erlang$haskell$ocaml$julia$python$docker_context$conda$pixi
+$cmd_duration$os$directory$git_branch$git_status\
+$c$cpp$fortran$cmake$xmake$rust$golang$zig$odin$nim$crystal$vlang$gleam$mojo\
+$lua$fennel$nodejs$bun$deno$elm$purescript$haxe$typst\
+$php$ruby$perl$raku$python$rlang$julia$quarto\
+$java$kotlin$scala$gradle$maven$dart$swift$dotnet$cobol\
+$elixir$erlang$haskell$ocaml$red$daml$opa$solidity\
+$custom\
+$docker_context$conda$pixi
   $character"""
 
 # Clock floats on the right side of the first line.
@@ -120,6 +127,7 @@ symbol = "\uE61E"
 format = "[\uE0B6](fg:blue)[$symbol( $version)](fg:fg0 bg:blue)[\uE0B4](fg:blue) "
 
 [cpp]
+disabled = false
 symbol = "\uE61D"
 format = "[\uE0B6](fg:blue)[$symbol( $version)](fg:fg0 bg:blue)[\uE0B4](fg:blue) "
 
@@ -212,6 +220,193 @@ format = "[\uE0B6](fg:orange)[$symbol( $version)](fg:fg0 bg:orange)[\uE0B4](fg:o
 symbol = "\uE624"
 format = "[\uE0B6](fg:purple)[$symbol( $version)](fg:fg0 bg:purple)[\uE0B4](fg:purple) "
 
+# ───────────── even more languages ─────────────
+[cmake]
+symbol = "\uE794"
+format = "[\uE0B6](fg:blue)[$symbol( $version)](fg:fg0 bg:blue)[\uE0B4](fg:blue) "
+
+[fortran]
+symbol = "\uE7DE"
+format = "[\uE0B6](fg:purple)[$symbol( $version)](fg:fg0 bg:purple)[\uE0B4](fg:purple) "
+
+[xmake]
+symbol = "△"
+format = "[\uE0B6](fg:green)[$symbol( $version)](fg:fg0 bg:green)[\uE0B4](fg:green) "
+
+[odin]
+symbol = "Ø"
+format = "[\uE0B6](fg:blue)[$symbol( $version)](fg:fg0 bg:blue)[\uE0B4](fg:blue) "
+
+[nim]
+symbol = "\uE677"
+format = "[\uE0B6](fg:yellow)[$symbol( $version)](fg:fg0 bg:yellow)[\uE0B4](fg:yellow) "
+
+[crystal]
+symbol = "\uE62F"
+format = "[\uE0B6](fg:bg5)[$symbol( $version)](fg:fg0 bg:bg5)[\uE0B4](fg:bg5) "
+
+[vlang]
+symbol = "\uE6AC"
+format = "[\uE0B6](fg:blue)[$symbol( $version)](fg:fg0 bg:blue)[\uE0B4](fg:blue) "
+
+[gleam]
+symbol = "\uF005"
+format = "[\uE0B6](fg:purple)[$symbol( $version)](fg:fg0 bg:purple)[\uE0B4](fg:purple) "
+
+[mojo]
+symbol = "🔥"
+format = "[\uE0B6](fg:red)[$symbol( $version)](fg:fg0 bg:red)[\uE0B4](fg:red) "
+
+[fennel]
+symbol = "\uE6AF"
+format = "[\uE0B6](fg:green)[$symbol( $version)](fg:fg0 bg:green)[\uE0B4](fg:green) "
+
+[elm]
+symbol = "\uE62C"
+format = "[\uE0B6](fg:aqua)[$symbol( $version)](fg:fg0 bg:aqua)[\uE0B4](fg:aqua) "
+
+[purescript]
+symbol = "<=>"
+format = "[\uE0B6](fg:bg5)[$symbol( $version)](fg:fg0 bg:bg5)[\uE0B4](fg:bg5) "
+
+[haxe]
+symbol = "\uE666"
+format = "[\uE0B6](fg:orange)[$symbol( $version)](fg:fg0 bg:orange)[\uE0B4](fg:orange) "
+
+[typst]
+symbol = "t"
+format = "[\uE0B6](fg:aqua)[$symbol( $version)](fg:fg0 bg:aqua)[\uE0B4](fg:aqua) "
+
+[raku]
+symbol = "🦋"
+format = "[\uE0B6](fg:purple)[$symbol( $version)](fg:fg0 bg:purple)[\uE0B4](fg:purple) "
+
+[rlang]
+symbol = "󰟔"
+format = "[\uE0B6](fg:blue)[$symbol( $version)](fg:fg0 bg:blue)[\uE0B4](fg:blue) "
+
+[quarto]
+symbol = "⨁"
+format = "[\uE0B6](fg:aqua)[$symbol( $version)](fg:fg0 bg:aqua)[\uE0B4](fg:aqua) "
+
+[gradle]
+symbol = "\uE660"
+format = "[\uE0B6](fg:bg5)[$symbol( $version)](fg:fg0 bg:bg5)[\uE0B4](fg:bg5) "
+
+[maven]
+symbol = "\uF1B2"
+format = "[\uE0B6](fg:red)[$symbol( $version)](fg:fg0 bg:red)[\uE0B4](fg:red) "
+
+[cobol]
+symbol = "\uF085"
+format = "[\uE0B6](fg:bg5)[$symbol( $version)](fg:fg0 bg:bg5)[\uE0B4](fg:bg5) "
+
+[red]
+symbol = "🔺"
+format = "[\uE0B6](fg:red)[$symbol( $version)](fg:fg0 bg:red)[\uE0B4](fg:red) "
+
+[daml]
+symbol = "Λ"
+format = "[\uE0B6](fg:aqua)[$symbol( $version)](fg:fg0 bg:aqua)[\uE0B4](fg:aqua) "
+
+[opa]
+symbol = "\uF132"
+format = "[\uE0B6](fg:blue)[$symbol( $version)](fg:fg0 bg:blue)[\uE0B4](fg:blue) "
+
+[solidity]
+symbol = "\uF0E7"
+format = "[\uE0B6](fg:grey)[$symbol( $version)](fg:fg0 bg:grey)[\uE0B4](fg:grey) "
+
+# ───────────── custom modules (languages Starship has no built-in module for) ─────────────
+# Shown only when matching files are in the current folder. Version comes from the tool
+# if it is installed; if not, the pill still shows with just the icon.
+
+[custom.typescript]
+detect_extensions = ["ts", "tsx", "mts", "cts"]
+detect_files = ["tsconfig.json"]
+command = "tsc --version 2>/dev/null | awk '{print $2}'"
+symbol = "\uE628"
+format = "[\uE0B6](fg:blue)[$symbol( $output)](fg:fg0 bg:blue)[\uE0B4](fg:blue) "
+
+[custom.clojure]
+detect_extensions = ["clj", "cljs", "cljc", "edn"]
+detect_files = ["project.clj", "deps.edn"]
+command = "clojure --version 2>/dev/null | awk '{print $NF}'"
+symbol = "\uE768"
+format = "[\uE0B6](fg:green)[$symbol( $output)](fg:fg0 bg:green)[\uE0B4](fg:green) "
+
+[custom.groovy]
+detect_extensions = ["groovy", "gvy"]
+command = "groovy --version 2>/dev/null | awk '{print $3}'"
+symbol = "\uE775"
+format = "[\uE0B6](fg:aqua)[$symbol( $output)](fg:fg0 bg:aqua)[\uE0B4](fg:aqua) "
+
+[custom.pascal]
+detect_extensions = ["pas", "pp", "dpr", "lpr"]
+command = "fpc -iV 2>/dev/null"
+symbol = "P"
+format = "[\uE0B6](fg:orange)[$symbol( $output)](fg:fg0 bg:orange)[\uE0B4](fg:orange) "
+
+[custom.lisp]
+detect_extensions = ["lisp", "lsp", "cl", "asd"]
+command = "sbcl --version 2>/dev/null | awk '{print $2}'"
+symbol = "λ"
+format = "[\uE0B6](fg:yellow)[$symbol( $output)](fg:fg0 bg:yellow)[\uE0B4](fg:yellow) "
+
+[custom.scheme]
+detect_extensions = ["scm", "ss"]
+command = "guile --version 2>/dev/null | head -n1 | awk '{print $NF}'"
+symbol = "λ"
+format = "[\uE0B6](fg:red)[$symbol( $output)](fg:fg0 bg:red)[\uE0B4](fg:red) "
+
+[custom.racket]
+detect_extensions = ["rkt"]
+command = "racket -e '(display (version))' 2>/dev/null"
+symbol = "λ"
+format = "[\uE0B6](fg:blue)[$symbol( $output)](fg:fg0 bg:blue)[\uE0B4](fg:blue) "
+
+[custom.nix]
+detect_extensions = ["nix"]
+detect_files = ["flake.nix", "shell.nix", "default.nix"]
+command = "nix --version 2>/dev/null | awk '{print $3}'"
+symbol = "\uF313"
+format = "[\uE0B6](fg:blue)[$symbol( $output)](fg:fg0 bg:blue)[\uE0B4](fg:blue) "
+
+
+# .m is shared with Objective-C, so MATLAB is detected by its other extensions only.
+[custom.matlab]
+detect_extensions = ["mlx", "slx", "mlapp"]
+symbol = "∑"
+format = "[\uE0B6](fg:orange)[$symbol](fg:fg0 bg:orange)[\uE0B4](fg:orange) "
+
+[custom.objc]
+detect_extensions = ["m", "mm"]
+detect_files = ["Podfile"]
+symbol = "\uF179"
+format = "[\uE0B6](fg:grey)[$symbol](fg:fg0 bg:grey)[\uE0B4](fg:grey) "
+
+[custom.assembly]
+detect_extensions = ["asm", "nasm", "s"]
+command = "nasm -v 2>/dev/null | awk '{print $3}'"
+symbol = "\uF2DB"
+format = "[\uE0B6](fg:bg5)[$symbol( $output)](fg:fg0 bg:bg5)[\uE0B4](fg:bg5) "
+
+[custom.ada]
+detect_extensions = ["adb", "ads", "gpr"]
+command = "gnat --version 2>/dev/null | head -n1 | awk '{print $NF}'"
+symbol = "Ⓐ"
+format = "[\uE0B6](fg:aqua)[$symbol( $output)](fg:fg0 bg:aqua)[\uE0B4](fg:aqua) "
+
+[custom.sql]
+detect_extensions = ["sql", "psql", "mysql"]
+symbol = "\uF1C0"
+format = "[\uE0B6](fg:light_blue)[$symbol](fg:bg3 bg:light_blue)[\uE0B4](fg:light_blue) "
+
+[custom.shell]
+detect_extensions = ["sh", "bash", "zsh", "fish", "ps1"]
+symbol = "\uF120"
+format = "[\uE0B6](fg:grey)[$symbol](fg:fg0 bg:grey)[\uE0B4](fg:grey) "
+
 # ───────────── environments ─────────────
 [docker_context]
 symbol = "\uF308"
@@ -240,4 +435,3 @@ disabled = true
 
 [line_break]
 disabled = false
-

@@ -14,6 +14,7 @@
       full_color = true;
       animation_frame_delay = 5;
       animation_timeout_sec = 0;
+      numlock = true;
 
       bg = "0x00000000";
       fg = "0x00FFFFFF";
