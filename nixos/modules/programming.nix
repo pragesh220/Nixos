@@ -11,6 +11,7 @@
     jdk25
     php
     phpPackages.composer
+    nodejs
 
     # Rust
     rustc

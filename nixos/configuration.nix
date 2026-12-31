@@ -19,6 +19,7 @@
     ./modules/performance.nix
     ./modules/gaming.nix
     ./modules/minecraft.nix
+    ./modules/waydroid.nix
   ];
 
   # ── Boot ────────────────────────────────────────────────────────────
